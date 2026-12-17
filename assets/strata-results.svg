@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152" role="img" aria-labelledby="name detail">
+  <title id="name">Qwen4 35B on an RTX 3080, measured decode throughput</title>
+  <desc id="detail">Across 30 requests per engine, pooled decode rose 10.3% from 160.84 to 177.45 tokens per second. The experimental build reached 234.26 before a length cap. The release peaked at 221.18 on a completed response. All rates include reasoning.</desc>
+  <rect x=".5" y=".5" width="899" height="151" rx="14" fill="#101c2c" stroke="#30455b"/>
+  <path d="M354 24v104 M629 24v104" stroke="#33465c"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <g fill="#c6d6e8" font-size="14" letter-spacing="1.5" font-weight="600">
+      <text x="24" y="34">MATCHED DECODE</text>
+      <text x="382" y="34">EXPERIMENTAL PEAK</text>
+      <text x="657" y="34">COMPLETED ANSWER</text>
+    </g>
+    <g font-size="38" font-weight="700" letter-spacing="-1">
+      <text x="24" y="82" fill="#69e1c0">+10.3%</text>
+      <text x="382" y="82" fill="#f3f8ff">234.26<tspan dx="7" font-size="20" font-weight="500" letter-spacing="0" fill="#b5cae0">tok/s</tspan></text>
+      <text x="657" y="82" fill="#f3f8ff">221.18<tspan dx="7" font-size="20" font-weight="500" letter-spacing="0" fill="#b5cae0">tok/s</tspan></text>
+    </g>
+    <!-- Same zero baseline for both bars, 0.9 pixels per token/s. -->
+    <rect x="163" y="52" width="144.76" height="10" rx="3" fill="#829bb6"/>
+    <rect x="163" y="70" width="159.70" height="10" rx="3" fill="#69e1c0"/>
+    <g fill="#c6d6e8" font-size="18">
+      <text x="24" y="122">160.84 → 177.45 tok/s</text>
+      <text x="382" y="122">Capped during reasoning</text>
+      <text x="657" y="122">Peak with released patch</text>
+    </g>
+  </g>
+</svg>
